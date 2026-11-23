@@ -26,9 +26,27 @@ p
 9 = W, X, Y, Z
 Answer: cellphone
 
-Task 3
+#Task 3
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6ced9c96-37b9-46ab-b2eb-6d70d89bbf22" />
 Solution: go to https://holloway.nz/steg/ and copy and paste this message, also be careful with whitespaces
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4d828bc9-457d-41be-947c-faf5724f185b" />
 answer: grand central terminal
+
+#Task 4
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4068eaf2-0acb-4daf-8a38-c10d4d41f8c6" />
+Solution:
+Короче зааходим на любой онлайн редактор с музыкой 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7878dff1-e764-4bf3-b50e-d3de7ecac4d8" />
+И переносим скаченную запись, после этого понимаем что она очень быстрая и замедляем ее
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b5483653-6c01-4180-8cea-5bb173c83312" />
+Типа такого пока она не замедлиться достаточно для понимания
+Но даже после этого она не ясна и мы переворачиваем ее 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1e12187d-e83a-47af-b96c-574bc23ed207" />
+
+После этого услышим код и это бужет ответом
+
+Answer: 3b27641fc5h0
+
+НО БУДЬТЕ ВНИМАТЕЛЬНЫ 8 СЛЫШИТЬСЯ КАК ENGLISH (H)
+
 
