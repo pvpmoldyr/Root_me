@@ -1,6 +1,6 @@
 #Task 1
-<img width="920" height="900" alt="image" src="https://github.com/user-attachments/assets/8ec35627-4f3a-45d5-a9a8-82e33cc16ab9" />
-<img width="750" height="695" alt="image" src="https://github.com/user-attachments/assets/a6f160d6-9d84-4654-a719-eec6522b43d4" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8ec35627-4f3a-45d5-a9a8-82e33cc16ab9" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a6f160d6-9d84-4654-a719-eec6522b43d4" />
 
 Answer: chatelet15h
 Solution: Just take a symbol that over dot 
@@ -25,3 +25,10 @@ p
 
 9 = W, X, Y, Z
 Answer: cellphone
+
+Task 3
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6ced9c96-37b9-46ab-b2eb-6d70d89bbf22" />
+Solution: go to https://holloway.nz/steg/ and copy and paste this message, also be careful with whitespaces
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4d828bc9-457d-41be-947c-faf5724f185b" />
+answer: grand central terminal
+
