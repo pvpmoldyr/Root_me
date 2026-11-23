@@ -29,6 +29,7 @@ Answer: cellphone
 #Task 3
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6ced9c96-37b9-46ab-b2eb-6d70d89bbf22" />
 Solution: go to https://holloway.nz/steg/ and copy and paste this message, also be careful with whitespaces
+
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4d828bc9-457d-41be-947c-faf5724f185b" />
 answer: grand central terminal
 
@@ -48,5 +49,19 @@ Solution:
 Answer: 3b27641fc5h0
 
 НО БУДЬТЕ ВНИМАТЕЛЬНЫ 8 СЛЫШИТЬСЯ КАК ENGLISH (H)
+
+#Task 5
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c26e3221-5a96-4a46-835f-6e3d564e62ce" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/74ed1dcc-f8fa-4cbf-a8ea-f75d112833d3" />
+Solution: кроче заходим на https://www.dcode.fr/exif-thumbnail
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9d730172-c802-4db2-97dd-d1a49b4b8d67" />
+И делаем типа Extract
+И после этого эту же картинку которую мы получили еще раз Extract
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a5bca540-c16c-4140-a11b-5601ad5c5f3a" />
+И все
+<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/e9d8c169-c4f1-400d-8873-bedd4c02cede" />
+Answer: B33r1sG00d!
+
+
 
 
